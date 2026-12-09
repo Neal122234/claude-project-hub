@@ -1,0 +1,5 @@
+{
+  "name": "claude-project-hub",
+  "owner": { "name": "claude-project-hub contributors" },
+  "plugins": [{ "name": "project-hub", "source": "./project-hub", "description": "Claude Code 桌面版的项目面板：按项目看会话、主线任务进度、截止倒计时、活跃热力图；新会话自动改名归类" }]
+}

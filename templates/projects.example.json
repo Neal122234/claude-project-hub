@@ -1,0 +1,23 @@
+{
+  "note": "项目登记表，放在 ~/.claude/project-hub/projects.json。会话标题「前缀·具体事」的前缀 → 项目；没登记的前缀自动成为自己的项目。main 是该项目一页主线的绝对路径，没有就写 null。",
+  "projects": [
+    {
+      "name": "个人网站",
+      "domain": "作品",
+      "prefixes": ["网站", "博客"],
+      "main": "/path/to/site/PROJECT.md"
+    },
+    {
+      "name": "读书计划",
+      "domain": "阅读",
+      "prefixes": ["读书", "书单"],
+      "main": "/path/to/notes/读书计划.md"
+    },
+    {
+      "name": "杂项",
+      "domain": "其他",
+      "prefixes": ["问答", "随手"],
+      "main": null
+    }
+  ]
+}
